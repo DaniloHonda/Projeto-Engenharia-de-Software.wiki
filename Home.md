@@ -1,6 +1,6 @@
 # Odyssey
 
-Aplicação web de automatização de roteiros de viagem
+Aplicação web de compra de ingressos
 
 ---
 
